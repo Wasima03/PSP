@@ -1,0 +1,30 @@
+Ejecutado por el proceso: 1
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 2
+El resultado de la suma de 23y31 es: 243
+Ejecutado por el proceso: 3
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 4
+El resultado de la suma de 233y45 es: 0
+Ejecutado por el proceso: 5
+El resultado de la suma de 24y324 es: 52374
+Ejecutado por el proceso: 1
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 2
+El resultado de la suma de 23y31 es: 243
+Ejecutado por el proceso: 3
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 4
+El resultado de la suma de 233y45 es: 0
+Ejecutado por el proceso: 5
+El resultado de la suma de 24y324 es: 52374
+Ejecutado por el proceso: 1
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 2
+El resultado de la suma de 23y31 es: 243
+Ejecutado por el proceso: 3
+El resultado de la suma de 2y3 es: 5
+Ejecutado por el proceso: 4
+El resultado de la suma de 233y45 es: 0
+Ejecutado por el proceso: 5
+El resultado de la suma de 24y324 es: 52374
